@@ -1,2 +1,3 @@
-# appneural-plugin-ocr
-@appneural/plugin-ocr OCR text extraction from images, PDFs, screenshots using AI/vision engines.
+# @appneural/plugin-ocr
+
+Part of the APPNEURAL plugin ecosystem. Provides OCR pipelines for extracting text from media. for @appneural/cli.
