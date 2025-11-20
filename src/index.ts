@@ -1,5 +1,5 @@
 import { Command } from "commander";
-import imagetotext from "./commands/imagetotext.js";
+import { registerCommands } from "./commands/index.js";
 
 const plugin = {
   name: "ocr",
